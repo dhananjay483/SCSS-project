@@ -1,8 +1,26 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
 body {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
   font-family: Arial, Helvetica, sans-serif;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 50px;
+  width: auto;
+  margin-right: 20px;
+}
+nav .logo-container {
+  color: rgb(246, 96, 96);
+  font-weight: bolder;
+  margin-left: 20px;
+}
+nav .logo-container span {
+  color: blue;
 }
 
 .nav-links li {
@@ -14,10 +32,21 @@ body {
   justify-content: flex-end;
   list-style-type: none;
   gap: 15px;
-  background-color: black;
   height: 50px;
   align-items: center;
-  color: white;
+  color: black;
+}
+.nav-links .Home {
+  font-size: 18px;
+}
+.nav-links .about {
+  font-size: 18px;
+}
+.nav-links .contact {
+  font-size: 18px;
+}
+.nav-links .photos {
+  font-size: 18px;
 }
 
 .main-section {
@@ -25,18 +54,184 @@ body {
   justify-content: center;
   align-items: center;
   height: 200px;
-  border-bottom: 1px solid black;
   background: blanchedalmond;
   margin-bottom: 20px;
 }
 .main-section input {
   width: 450px;
   height: 30px;
-  border-radius: 20px;
+}
+.main-section button {
+  height: 35px;
+  width: 100px;
+  background-color: rgb(18, 208, 18);
+  color: rgb(243, 239, 239);
+  font-size: large;
+  font-weight: 700;
 }
 
-.container {
+.button-section {
+  display: flex;
+  justify-content: space-between;
+  margin: 20px 0;
+}
+.button-section .previous-btn {
+  width: 100px;
+  height: 30px;
+  padding: 8px 16px;
+  margin: 20px;
+  border: 1px solid #ccc;
+  background-color: rgb(30, 224, 159);
+  cursor: pointer;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+}
+.button-section .next-btn {
+  width: 100px;
+  height: 30px;
+  padding: 8px 16px;
+  margin: 20px;
+  border: 1px solid #ccc;
+  background-color: rgb(30, 224, 159);
+  cursor: pointer;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+}
+.button-section .one {
+  height: 40px;
+  width: 40px;
+  border: 1px solid black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+  color: white;
+  background-color: rgb(35, 207, 150);
+}
+.button-section .two {
+  height: 40px;
+  width: 40px;
+  border: 1px solid black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+  color: rgb(16, 121, 121);
+  background-color: #ccc;
+}
+.button-section .three {
+  height: 40px;
+  width: 40px;
+  border: 1px solid black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+  color: rgb(16, 121, 121);
+  background-color: #ccc;
+}
+.button-section .four {
+  height: 40px;
+  width: 40px;
+  border: 1px solid black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+  color: rgb(16, 121, 121);
+  background-color: #ccc;
+}
+.button-section .page {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  gap: 12px;
+}
+
+.footer-container {
+  height: 350px;
+  background-color: rgb(199, 195, 195);
+  text-align: center;
+  border-radius: 10px;
+}
+.footer-container .footer-heading {
+  display: flex;
+  justify-content: flex-end;
+}
+.footer-container .footer-heading ul {
+  color: white;
+  padding: 20px;
+  list-style: none;
+  padding: 30px;
+  margin: 60px;
+  letter-spacing: 2px;
+}
+.footer-container .footer-input {
+  margin-left: 4rem;
+}
+.footer-container .footer-input input {
+  width: 400px;
+  height: 30px;
+}
+.footer-container .footer-input button {
+  height: 35px;
+}
+
+.copyright {
+  text-align: center;
+}
+
+.item1 {
+  background-color: rgb(160, 157, 157);
+  grid-area: header;
+}
+
+.item2 {
+  background-color: rgb(218, 218, 40);
+  grid-area: menu;
+}
+
+.item3 {
+  background-color: rgb(88, 86, 86);
+  grid-area: main;
+}
+
+.item4 {
+  background-color: red;
+  grid-area: center;
+}
+
+.item5 {
+  background-color: rgb(160, 157, 157);
+  grid-area: right;
+}
+
+.item6 {
+  background-color: rgb(71, 111, 141);
+  grid-area: middle;
+}
+
+.item7 {
+  background-color: rgb(255, 140, 0);
+  grid-area: lower;
+}
+
+.item8 {
+  background-color: rgb(160, 157, 157);
+  grid-area: footer;
+}
+
+.grid-container {
   display: grid;
+  grid-template-areas: "header header header header " "menu main   center  right " "menu middle middle middle " "menu lower lower lower   " "menu footer footer footer ";
+  grid-gap: 10px;
+  padding: 10px;
+}
+
+.grid-container > div {
+  color: white;
+  text-align: center;
+  padding: 30px 0;
 }
 
 /*# sourceMappingURL=index.css.map */

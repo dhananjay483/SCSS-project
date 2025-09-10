@@ -21,35 +21,223 @@ body {
 	box-sizing: border-box;
 	font-family: Arial, Helvetica, sans-serif;
 }
-
-.nav-links li {
-    margin-right: 20px; 
-  }
-  .nav-links {
-    display: flex;
-    justify-content: flex-end;
-    list-style-type: none;
-    gap: 15px; 
-    background-color: black;
-    height: 50px;
-    align-items: center;
-    color: white;
-  }
-.main-section{
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    height: 200px;
-    border-bottom: 1px solid black;
-    background: blanchedalmond;
-    margin-bottom: 20px;
-    input{
-        width: 450px;
-        height: 30px;
-        border-radius: 20px;
-    }
+nav {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	height: 50px;
+	width: auto;
+	margin-right: 20px;
+	.logo-container {
+		color: rgb(246, 96, 96);
+		font-weight: bolder;
+		margin-left: 20px;
+		span {
+			color: blue;
+		}
+	}
 }
-.container {
-    display: grid;
-    
-  }
+.nav-links li {
+	margin-right: 20px;
+}
+.nav-links {
+	display: flex;
+	justify-content: flex-end;
+	list-style-type: none;
+	gap: 15px;
+	height: 50px;
+	align-items: center;
+	color: black;
+	.Home {
+		font-size: 18px;
+	}
+	.about {
+		font-size: 18px;
+	}
+	.contact {
+		font-size: 18px;
+	}
+	.photos {
+		font-size: 18px;
+	}
+}
+.main-section {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	height: 200px;
+	background: blanchedalmond;
+	margin-bottom: 20px;
+	input {
+		width: 450px;
+		height: 30px;
+	}
+	button {
+		height: 35px;
+		width: 100px;
+		// border-radius: 0 10px 10px 0; // top right bottam left
+		background-color: rgb(18, 208, 18);
+		color: rgb(243, 239, 239);
+		font-size: large;
+		font-weight: 700;
+	}
+}
+.button-section {
+	display: flex;
+	justify-content: space-between;
+	margin: 20px 0;
+	.previous-btn {
+		width: 100px;
+		height: 30px;
+		padding: 8px 16px;
+		margin: 20px;
+		border: 1px solid #ccc;
+		background-color: rgb(30, 224, 159);
+		cursor: pointer;
+		border-radius: 5px;
+		transition: background-color 0.3s ease;
+	}
+	.next-btn {
+		width: 100px;
+		height: 30px;
+		padding: 8px 16px;
+		margin: 20px;
+		border: 1px solid #ccc;
+		background-color: rgb(30, 224, 159);
+		cursor: pointer;
+		border-radius: 5px;
+		transition: background-color 0.3s ease;
+	}
+	.one {
+		height: 40px;
+		width: 40px;
+		border: 1px solid black;
+		display: flex;
+		justify-content: center;
+		align-items: center;
+		border-radius: 10px;
+		color: white;
+		background-color: rgb(35, 207, 150);
+	}
+	.two {
+		height: 40px;
+		width: 40px;
+		border: 1px solid black;
+		display: flex;
+		justify-content: center;
+		align-items: center;
+		border-radius: 10px;
+		color: rgb(16, 121, 121);
+		background-color: #ccc;
+	}
+	.three {
+		height: 40px;
+		width: 40px;
+		border: 1px solid black;
+		display: flex;
+		justify-content: center;
+		align-items: center;
+		border-radius: 10px;
+		color: rgb(16, 121, 121);
+		background-color: #ccc;
+	}
+	.four {
+		height: 40px;
+		width: 40px;
+		border: 1px solid black;
+		display: flex;
+		justify-content: center;
+		align-items: center;
+		border-radius: 10px;
+		color: rgb(16, 121, 121);
+		background-color: #ccc;
+	}
+	.page {
+		display: flex;
+		flex-direction: row;
+		justify-content: space-around;
+		gap: 12px;
+	}
+}
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+.footer-container {
+	
+	height: 350px;
+	background-color: rgb(199, 195, 195);
+	text-align: center;
+	border-radius: 10px;
+	.footer-heading {
+		display: flex;
+		justify-content: flex-end;
+		ul {
+			color: white;
+			padding: 20px;
+			list-style: none;
+			padding: 30px;
+			margin: 60px;
+			letter-spacing: 2px;
+		}
+	}
+	.footer-input {
+		margin-left: 4rem;
+		input {
+			width: 400px;
+			height: 30px;
+			// border-radius: 10px;
+			// border-radius: 10px 0 0 10px;
+		}
+		button {
+			height: 35px;
+			// border-radius: 0 10px 10px 0; // top right bottam left
+		}
+	}
+}
+.copyright {
+	text-align: center;
+}
+
+@mixin set-grid-area($color, $class-name) {
+	background-color: $color;
+	grid-area: $class-name;
+}
+.item1 {
+	@include set-grid-area(rgb(160, 157, 157), header);
+}
+.item2 {
+	@include set-grid-area(rgb(218, 218, 40), menu);
+}
+.item3 {
+	@include set-grid-area(rgb(88, 86, 86), main);
+}
+.item4 {
+	@include set-grid-area(red, center);
+}
+.item5 {
+	@include set-grid-area(rgb(160, 157, 157), right);
+}
+.item6 {
+	@include set-grid-area(rgb(71, 111, 141), middle);
+}
+.item7 {
+	@include set-grid-area(rgb(255, 140, 0), lower);
+}
+.item8 {
+	@include set-grid-area(rgb(160, 157, 157), footer);
+}
+.grid-container {
+	display: grid;
+	grid-template-areas:
+		"header header header header "
+		"menu main   center  right "
+		"menu middle middle middle "
+		"menu lower lower lower   "
+		"menu footer footer footer ";
+	grid-gap: 10px;
+	padding: 10px;
+}
+.grid-container > div {
+	// style the direct child of grid container
+	color: white;
+	text-align: center;
+	padding: 30px 0;
+}

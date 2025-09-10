@@ -1,36 +1,93 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>SCSS</title>
     <link rel="stylesheet" href="styles/css/index.css">
 </head>
+
 <body>
-    
+
     <header>
         <nav>
+            <div class="logo-container">
+                <p>ITOBUZ <span>LOGO</span></p>
+            </div>
             <ul class="nav-links">
-               <li>Home</li>
-               <li>About</li>
-               <li>Contact</li>
-               <li>Photos</li>
+                <li class="Home">Home</li>
+                <li class="about">About</li>
+                <li class="contact">Contact</li>
+                <li class="photos">Photos</li>
             </ul>
-            </nav>
+        </nav>
     </header>
     <div class="main-section">
         <input type="text" placeholder="Something type here...">
+        <button>Search</button>
     </div>
-    <div class="container">
-       <div class="grid-content">
-        <header class="Header-content">Header</header>
-        <div class="left-sidebar">Left Sidebar</div>
-        <div class="main-content">Main Content</div>
-        <div class="left-content">left Content</div>
-        <div class="right-content">Right Content</div>
-        <div class="right-sidebar">Right Sidebar</div>
-       </div>
-        <footer class="footer">Footer</footer>
+    <div class="grid-container">
+        <div class="item1">Header</div>
+        <div class="item2">Menu</div>
+        <div class="item3">Main Content</div>
+        <div class="item4">Upper Content center</div>
+        <div class="item5">Upper Content Right</div>
+        <div class="item6">Middle Content</div>
+        <div class="item7">Lower Content2</div>
+        <div class="item8">Sticky Footer</div>
+      </div>
+    <div class="button-section">
+        <button class="previous-btn">Previous</button>
+        <div class="page">
+            <div class="one">1</div>
+            <div class="two">2</div>
+            <div class="three">3</div>
+            <div class="four">4</div>
+        </div>
+        <button class="next-btn">Next Page</button>
     </div>
+  
+    <footer>
+        
+        <div class="footer-container">
+            <div class="footer-heading">
+                <ul>
+                    <li>About Us</li>
+                    <li>Help Support</li>
+                    <li>Contact Us</li>
+                    <li>Our Product</li>
+                    <li>Our Services</li>
+                </ul>
+                <ul>
+                    <li>Our Employee</li>
+                    <li>Query & Support</li>
+                    <li>IOS Support</li>
+                    <li>Our Management</li>
+                    <li>Our Team</li>
+                </ul>
+                <ul>
+                    <div class="page">
+                        <div class="one">1</div>
+                        <div class="two">2</div>
+                        <div class="three">3</div>
+                        <div class="four">4</div>
+                    </div>
+                    <li>Follow Us</li>
+                    <li>Our Branch</li>
+                </ul>
+            </div>
+            <div class="footer-icon">
+
+            </div>
+            <div class="footer-input">
+                <input type="email"placeholder="Enter your email@.com">
+                <button>Subscribe</button>
+            </div>
+        </div>
+        <p class="copyright">&copy; 2024 Your Name/ITOBUZ. All Rights Reserved.</p>
+    </footer>
+
 </body>
+
 </html>
